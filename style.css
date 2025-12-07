@@ -1,0 +1,107 @@
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f4f9;
+    margin: 0;
+}
+
+.container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 350px; /* Genişlik ayarı */
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.timer-display {
+    font-size: 3.5em; /* Kronometre formatı için küçültüldü */
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #4a4a4a;
+    letter-spacing: 2px;
+    padding: 10px;
+    border: 3px solid #ccc;
+    border-radius: 10px;
+}
+
+.controls button {
+    padding: 12px 20px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.0em;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.controls button:active {
+    transform: scale(0.98);
+}
+
+.start {
+    background-color: #4CAF50; /* Yeşil */
+    color: white;
+}
+
+.pause {
+    background-color: #FFC107; /* Sarı/Turuncu */
+    color: #333;
+}
+
+.reset {
+    background-color: #007bff; /* Mavi (Lap Kaydet) */
+    color: white;
+}
+
+.laps-container {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.laps-container h2 {
+    color: #555;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+#lapList {
+    list-style: none;
+    padding: 0;
+    max-height: 200px;
+    overflow-y: auto; /* Çok tur olursa kaydırma çubuğu */
+    text-align: left;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+#lapList li {
+    padding: 8px 15px;
+    border-bottom: 1px solid #eee;
+    font-family: monospace;
+    display: flex;
+    justify-content: space-between;
+}
+
+#lapList li:last-child {
+    border-bottom: none;
+    font-weight: bold; /* Son turu vurgula */
+    background-color: #f9f9f9;
+}
+
+.reset-all { /* Tur Sıfırla butonu stili */
+    background-color: #F44336; /* Kırmızı */
+    color: white;
+    width: 100%;
+    margin: 5px 0 0 0;
+}
